@@ -1,0 +1,23 @@
+name: Feature Request
+description: Suggest a new feature, free genealogy archive source, or workflow improvement for RootVault.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea that would make RootVault even better for offline family history preservation? Share it below!
+  - type: textarea
+    id: summary
+    attributes:
+      label: What would you like to see?
+      description: Describe the feature or improvement clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Why is this useful?
+      description: How would this help your family tree research or offline archiving workflow?
+    validations:
+      required: false

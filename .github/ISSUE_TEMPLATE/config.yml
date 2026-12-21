@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: RootVault & Browser Tools on VeteranPrepper
+    url: https://www.veteranprepper.org/p/social-media-signature.html
+    about: Download RootVault and explore other offline-first tools from veteranprepper.org.
+  - name: Support Development (GitHub Sponsors)
+    url: https://github.com/sponsors/venuspcs
+    about: Optional donations to support free VeteranPrepper software updates.

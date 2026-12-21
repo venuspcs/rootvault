@@ -1,0 +1,65 @@
+name: Bug Report
+description: Report a crash, import error, UI glitch, or anything that doesn't behave as expected in RootVault.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve RootVault! Please fill in as much as you can.
+        If you used the in-app **Report Bug** button, paste what it copied into the diagnostic field at the bottom.
+  - type: input
+    id: version
+    attributes:
+      label: RootVault Version
+      description: Shown in the About tab or copied by the Report Bug button.
+      placeholder: v2.1.0
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating System & Version
+      placeholder: e.g. Windows 11 24H2, Windows 10 22H2, Ubuntu 24.04, Debian 13
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area of RootVault
+      options:
+        - Family Tree Canvas
+        - Ancestry.com Duplicator / Import
+        - GEDCOM Import / Export
+        - Media Vault (Photos & Documents)
+        - Validation & Cleanup
+        - AI Auto-Research
+        - Portable Backup / Restore
+        - Installer / Launch / Other
+    validations:
+      required: true
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What Happened
+      description: Describe the bug and what you expected to happen instead. Screenshots help a lot (please blur private family details).
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open RootVault and select ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Optional Diagnostic Paste
+      description: Paste the diagnostic text from the in-app Report Bug button, or any error message. Please remove personal information first.
+      render: text
+    validations:
+      required: false

@@ -1,0 +1,55 @@
+name: Hardware & OS Compatibility Report
+description: Tell us how RootVault runs on your computer and operating system.
+title: "[Hardware]: "
+labels: ["hardware-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping test RootVault compatibility across different PCs and Linux distros! Even a quick "runs great" report helps.
+  - type: input
+    id: version
+    attributes:
+      label: RootVault Version
+      placeholder: v2.1.0
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating System & Distro/Version
+      placeholder: e.g. Windows 11 24H2, Linux Mint 22, Ubuntu 24.04, Debian 13
+    validations:
+      required: true
+  - type: input
+    id: cpu
+    attributes:
+      label: CPU & RAM
+      placeholder: e.g. Intel Core i5-12400 / 16 GB RAM
+    validations:
+      required: true
+  - type: input
+    id: tree_size
+    attributes:
+      label: Approximate Family Tree Size (Optional)
+      placeholder: e.g. 500 people, 4,000+ people
+    validations:
+      required: false
+  - type: dropdown
+    id: status
+    attributes:
+      label: Overall Experience
+      options:
+        - Installs & Runs Smoothly
+        - Runs with Minor Quirks
+        - Slow / High Memory Usage
+        - Failed to Install or Launch
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Observations
+      description: Any notes about installation, Ancestry browser detection, AI Auto-Research speed, or display scaling.
+    validations:
+      required: false
