@@ -3,7 +3,7 @@
 **RootVault** is a closed-source, offline-first family tree vault, Ancestry.com duplicator, record cleaner, and free-source AI genealogy researcher — built solo by a disabled U.S. Navy veteran.
 
 🌐 Learn more & download: [veteranprepper.org — Browser Tools](https://www.veteranprepper.org/p/social-media-signature.html)
-🔑 Buy a Lifetime License for Linux ($14.99, one payment): [Guides and Gadgets store](https://guides.veteranprepper.org/b/9NpgB)
+🔑 Buy a Lifetime License for Linux & Windows ($14.99, one payment): [Guides and Gadgets store](https://guides.veteranprepper.org/b/9NpgB)
 
 ---
 
@@ -13,26 +13,23 @@ This repository is **strictly for compiled RootVault releases and community feed
 
 Use it to:
 
-- ⬇️ **Download compiled releases** (Linux x86-64 and ARM64 portable archives, and a Windows x64 MSI) from [Releases](https://github.com/venuspcs/rootvault/releases)
+- ⬇️ **Download compiled releases** (Linux x86-64 and ARM64 portable archives, and Windows x64 MSI installer) from [Releases](https://github.com/venuspcs/rootvault/releases)
 - 🐞 **File Bug Reports** — crashes, import glitches, UI issues, or anything that misbehaves
 - 🖥️ **Submit Hardware & OS Compatibility Reports** — how RootVault runs on your machine
 - 💡 **Request Features** — ideas for new free genealogy sources, exports, or workflow improvements
 
-## Latest Release for Linux: v2.2.0 (7-Day Free Trial)
+## Latest Release: v2.2.0 (7-Day Free Trial — Linux & Windows)
 
-- **Free for 7 days** with everything turned on. After that you can still view your tree and save copies of it (GEDCOM export and ZIP backup). A one-time Lifetime License turns editing, importing and research back on.
+- **7-day free trial** with everything turned on. After that you can still view your tree and save copies of it (GEDCOM export and ZIP backup). A one-time Lifetime License turns editing, importing and research back on.
 - **Linux x86-64 (regular PCs):** [RootVault-2.2.0-linux-x86_64.tar.gz](https://github.com/venuspcs/rootvault/releases/download/v2.2.0/RootVault-2.2.0-linux-x86_64.tar.gz)
 - **Linux ARM64 (Raspberry Pi 5 and similar):** [RootVault-2.2.0-linux-aarch64.tar.gz](https://github.com/venuspcs/rootvault/releases/download/v2.2.0/RootVault-2.2.0-linux-aarch64.tar.gz)
+- **Windows x64 Installer:** [RootVault-2.2.0-win-x64.msi](https://github.com/venuspcs/rootvault/releases/download/v2.2.0/RootVault-2.2.0-win-x64.msi)
 - **Checksums:** [SHA256SUMS](https://github.com/venuspcs/rootvault/releases/download/v2.2.0/SHA256SUMS)
-- **Lifetime License:** [$14.99, one payment, no subscription](https://guides.veteranprepper.org/b/9NpgB). Your key is checked on your own computer, with no account needed.
+- **Lifetime License:** [$14.99, one payment, no subscription](https://guides.veteranprepper.org/b/9NpgB). The same license key works on both Linux and Windows, and is checked on your own computer with no account needed.
 
-**To run it:** unpack the archive, open the folder and run `./RootVault`.
-
-## Windows: v2.1.0
-
-- **Windows x64 Installer:** [RootVault-2.1.0-win-x64.msi](https://github.com/venuspcs/rootvault/releases/download/v2.1.0/RootVault-2.1.0-win-x64.msi)
-- **Checksums:** [SHA256SUMS.txt](https://github.com/venuspcs/rootvault/releases/download/v2.1.0/SHA256SUMS.txt)
-- License keys do not work in version 2.1.0.
+**To run it:**
+- **Linux:** unpack the archive, open the folder and run `./RootVault`.
+- **Windows:** run `RootVault-2.2.0-win-x64.msi`, then launch **RootVault** from the Start Menu or Desktop shortcut. Upgrading from v2.1.0 keeps your existing family tree and photos intact.
 
 ### Verify SHA-256 Checksums
 
@@ -43,7 +40,7 @@ sha256sum -c SHA256SUMS --ignore-missing
 
 **Windows (PowerShell):**
 ```powershell
-Get-FileHash .\RootVault-2.1.0-win-x64.msi -Algorithm SHA256
+Get-FileHash .\RootVault-2.2.0-win-x64.msi -Algorithm SHA256
 ```
 
 ## File a report
