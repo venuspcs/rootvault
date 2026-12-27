@@ -1,5 +1,7 @@
 # RootVault: Releases & Bug Reports
 
+> **[💖 Help me keep this free - Sponsor Now →](https://github.com/sponsors/venuspcs)**
+
 **RootVault** is a closed-source, offline-first family tree vault, Ancestry.com duplicator, record cleaner, and free-source AI genealogy researcher — built solo by a disabled U.S. Navy veteran.
 
 🌐 Learn more & download: [veteranprepper.org — Browser Tools](https://www.veteranprepper.org/p/social-media-signature.html)
