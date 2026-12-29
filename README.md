@@ -18,13 +18,13 @@ Use it to:
 - 🖥️ **Submit Hardware & OS Compatibility Reports** — how RootVault runs on your machine
 - 💡 **Request Features** — ideas for new free genealogy sources, exports, or workflow improvements
 
-## Latest Release: v2.2.1 (7-Day Free Trial — Linux & Windows)
+## Latest Release: v2.3.0 for Linux (7-Day Free Trial), Windows stays on v2.2.1
 
 - **7-day free trial** with everything turned on. After that you can still view your tree and save copies of it (GEDCOM export and ZIP backup). A one-time Lifetime License turns editing, importing and research back on.
-- **Linux x86-64 (regular PCs):** [RootVault-2.2.1-linux-x86_64.tar.gz](https://github.com/venuspcs/rootvault/releases/download/v2.2.1/RootVault-2.2.1-linux-x86_64.tar.gz)
-- **Linux ARM64 (Raspberry Pi 5 and similar):** [RootVault-2.2.1-linux-aarch64.tar.gz](https://github.com/venuspcs/rootvault/releases/download/v2.2.1/RootVault-2.2.1-linux-aarch64.tar.gz)
-- **Windows x64 Installer:** [RootVault-2.2.1-win-x64.msi](https://github.com/venuspcs/rootvault/releases/download/v2.2.1/RootVault-2.2.1-win-x64.msi)
-- **Checksums:** [SHA256SUMS](https://github.com/venuspcs/rootvault/releases/download/v2.2.1/SHA256SUMS)
+- **Linux x86-64 (regular PCs):** [RootVault-2.3.0-linux-x86_64.tar.gz](https://github.com/venuspcs/rootvault/releases/download/v2.3.0/RootVault-2.3.0-linux-x86_64.tar.gz)
+- **Linux ARM64 (Raspberry Pi 5 and similar):** [RootVault-2.3.0-linux-aarch64.tar.gz](https://github.com/venuspcs/rootvault/releases/download/v2.3.0/RootVault-2.3.0-linux-aarch64.tar.gz)
+- **Windows x64 Installer (v2.2.1, the newest Windows build):** [RootVault-2.2.1-win-x64.msi](https://github.com/venuspcs/rootvault/releases/download/v2.2.1/RootVault-2.2.1-win-x64.msi)
+- **Checksums:** [SHA256SUMS for Linux v2.3.0](https://github.com/venuspcs/rootvault/releases/download/v2.3.0/SHA256SUMS) and [SHA256SUMS for Windows v2.2.1](https://github.com/venuspcs/rootvault/releases/download/v2.2.1/SHA256SUMS)
 - **Lifetime License:** [$14.99, one payment, no subscription](https://store.veteranprepper.org/buy/rootvault). Your license key is shown on your order page after checkout. The same license key works on both Linux and Windows, and is checked on your own computer with no account needed.
 
 **To run it:**
